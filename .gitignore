@@ -1,0 +1,5 @@
+.venv
+.idea
+__marimo__
+__pycache__
+.env
